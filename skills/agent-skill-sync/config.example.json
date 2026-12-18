@@ -1,0 +1,48 @@
+{
+  "drive_root_folder_id": "REPLACE_WITH_YOUR_DRIVE_FOLDER_ID",
+  "drive_root_folder_name": "skill-registry",
+  "stable_index_file_id": "REPLACE_WITH_YOUR_STABLE_JSON_FILE_ID",
+  "registry_index_file_id": "REPLACE_WITH_YOUR_REGISTRY_JSON_FILE_ID",
+  "packages_folder_id": "REPLACE_WITH_YOUR_PACKAGES_FOLDER_ID",
+  "history_folder_id": "REPLACE_WITH_YOUR_HISTORY_FOLDER_ID",
+  "release_docs_folder_id": "REPLACE_WITH_YOUR_RELEASE_DOCS_FOLDER_ID",
+  "policy_doc_file_id": "REPLACE_WITH_YOUR_POLICY_DOC_FILE_ID",
+  "release_policy_file_id": "REPLACE_WITH_YOUR_RELEASE_POLICY_FILE_ID",
+  "hosts": {
+    "antigravity": {
+      "skills": "~/.gemini/config/skills",
+      "plugin": "~/.gemini/config/plugins/office/skills",
+      "personal": "~/.gemini/config/plugins/personal/skills",
+      "management_plugins": [
+        "~/.gemini/config/plugins/analytics/skills",
+        "~/.gemini/config/plugins/finance/skills"
+      ]
+    },
+    "codex": {
+      "skills": "~/.codex/skills"
+    }
+  },
+  "local_roots": {
+    "skills": "~/.gemini/config/skills",
+    "plugin": "~/.gemini/config/plugins/office/skills",
+    "personal": "~/.gemini/config/plugins/personal/skills"
+  },
+  "ssot_repo": "~/workspace/agent-skill-sync/skills",
+  "state_file": "~/.gemini/config/skill-sync-state.json",
+  "backup_dir": "~/.gemini/config/.backups/skills",
+  "codex_backup_dir": "~/.gemini/config/.backups/codex-skills",
+  "preserve_paths": ["auth", ".env", "logs"],
+  "alias_map": {
+    "legacy-slides": "team-slides",
+    "legacy-financial-monitor": "peer-financial-benchmark"
+  },
+  "management_migrated_ids": [
+    "legacy-financial-monitor",
+    "legacy-inventory-skill"
+  ],
+  "protected_forks": [
+    "protected-ppt-template",
+    "protected-approval-flow",
+    "team-slides"
+  ]
+}
